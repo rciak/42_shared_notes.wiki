@@ -1,11 +1,11 @@
-#### Preparational step at 42 Vienna Computers:
+# Git Commands in Workflows
+
+### Preparational step at 42 Vienna Computers
 
 Install the program `meld` and link it to git as described [here][install_meld].
 
 [install_meld]: https://github.com/rciak/42_shared_notes/wiki/Avoid-getting-upset-by-some-set-ups#meld
 
-
-# Git Commands in Workflows
 
 *Remark:* Many of the following commands can be **followed by a list of files** making them more selective ...
 
@@ -39,8 +39,8 @@ Install the program `meld` and link it to git as described [here][install_meld].
   *or* `git log --graph --decorate=short --all --oneline --color | less -R -X`  
   *or* `git log --graph --decorate=short --all --oneline --color | less -R -X | head -17`
 
-git checkout <commit ID>
-git checkout main
+* `git checkout <commit ID>`
+* `git checkout main`         (if you want to return to the main branch afterwards)
 
 
 
