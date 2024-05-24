@@ -18,6 +18,6 @@
   * *Download* the provided [configuration file][gitconfig_file] for git
   * *Move the file* to your **home directory**
   * *Rename* it to  -->  `.gitconfig`  <--  (note the dot!) ***unless the filename is already used!***
-  * *Open* the file and **adopt user name and Emailadress** - they will be used by git when you commit something
+  * *Open* the file and **adopt user name and Emailaddress** - they will be used by git when you commit something
 
 [gitconfig_file]: https://github.com/rciak/42_shared_notes/blob/main/meld/ADOPT_and_RENAME_ME_gitconfig
