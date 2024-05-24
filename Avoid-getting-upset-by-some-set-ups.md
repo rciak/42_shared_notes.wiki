@@ -11,9 +11,9 @@
 ## SETUP on 42 Vienna machines:
 
 1. Install meld:
-  * Go with the mouse to the right bottom corner and click on the Icon with 9 dots
-  * In listed apps: Find the 42 Package Manager and start it
-  * Go the line  where "meld" is written and click there on "Install".
+  * Go with the mouse to the right bottom corner and click on the *Icon with 9 dots*
+  * In listed apps: Find the *42 Package Manager* and start it
+  * Go the line  where "*meld*" is written and click there on "Install".
 2. Connect meld with git:
   * *Download* the provided [configuration file][gitconfig_file] for git
   * *Move the file* to your **home directory**
