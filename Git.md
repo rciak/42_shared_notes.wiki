@@ -25,27 +25,21 @@ Install the program `meld` and link it to git as described [here][install_meld].
 
 ### Branches: listing, creating, switching and merging
 
-git branch
-git branch new_branch
-git checkout new_branch
-: 
-git checkout main     (or other branch in which we want to merge)
-git merge new_branch
+* `git branch`
+* `git branch new_branch`
+* `git checkout new_branch`  
+:  
+:  
+* `git checkout main`     (or other branch in which we want to merge)
+* `git merge new_branch`
 
-## Using git as time machine to return to state of an old commit
-git log --graph --decorate=short --all --oneline --color | less -R -X
+### Using git as time machine to return to state of an old commit
+* `git log --graph --decorate=short --all --oneline --color | less -R -X`  
+  *or* `git log --graph --decorate=short --all --oneline --color | less -R -X`  
+  *or* `git log --graph --decorate=short --all --oneline --color | less -R -X | head -17`
+
 git checkout <commit ID>
 git checkout main
-
-
-
-
-git difftool 6af5a52fcf7b82e19aa31045729c839b7179fef5 01d80e8a6810aa875d2b73c5afc48e5015a2615a
-
-git log --graph --decorate=short --all --oneline --color | less -R -X | head -17
-
-
-
 
 
 
@@ -54,3 +48,4 @@ git log --graph --decorate=short --all --oneline --color | less -R -X | head -17
 
 * `git ls-files`
 * `git revert`  and `git revert --abort`
+* `git difftool <commit ID1> <commit ID2>`
