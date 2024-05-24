@@ -9,19 +9,20 @@ Install the program `meld` and link it to git as described [here][install_meld].
 
 *Remark:* Many of the following commands can be **followed by a list of files** making them more selective ...
 
-### Adding changes more securely and commiting more organized
+### Adding changes more securely and more organized
 
-#### See the changes made after the last `git add`
-* `git status`
-* `git difftool`
+1. See the changes made after the last `git add`
+    * `git status`
+    * `git difftool`
 
-#### Preparing more organized or even atomic commits: Add only selected changes
-* `git add -p`
+2. Preparing more organized or even atomic commits: Add only selected changes
+    * `git add -p`
 
-#### More secure commiting: See all the changes that have been added so far:
-* `git difftool --staged`
-* `git commit`
+3. Continue coding more / repeat 2. until commit is ready
 
+4. More secure commiting: See all the changes that have been added so far:
+    * `git difftool --staged`
+    * `git commit`
 
 ### Branches: listing, creating, switching and merging
 
