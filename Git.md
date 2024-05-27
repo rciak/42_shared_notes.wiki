@@ -49,4 +49,6 @@ Install the program `meld` and link it to git as described [here][install_meld].
 
 * `git ls-files`
 * `git revert`  and `git revert --abort`
-* `git difftool <commit ID1> <commit ID2>`
+* `git difftool <commit ID1> <commit ID2>`  
+
+* `git stash` and `git stash pop`  
