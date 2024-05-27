@@ -11,7 +11,7 @@ Install the program `meld` and link it to git as described [here][install_meld].
 
 ### Adding changes more securely and more organized
 
-1. See the changes made after the last `git add`
+1. See the changes made since the last `git add`
     * `git status`
     * `git difftool`
 
