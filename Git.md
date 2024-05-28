@@ -35,7 +35,7 @@ Install the program `meld` and link it to git as described [here][install_meld].
 * `git merge new_branch`
 
 ### Using git as time machine to return to state of an old commit
-* `git log --graph --decorate=short --all --oneline --color | less -R -X`  
+* `git log --graph --all --oneline
   *or* `git log --graph --decorate=short --all --oneline --color | less -R -X`  
   *or* `git log --graph --decorate=short --all --oneline --color | less -R -X | head -17`
 
