@@ -1,3 +1,10 @@
+# Learning git
+
+* A [game][ohmygit] to learn git.
+
+[ohmygit]: https://ohmygit.org/
+
+
 # Git Commands in Workflows
 
 ### Preparational step at 42 Vienna Computers
