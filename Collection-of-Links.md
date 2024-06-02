@@ -1,11 +1,19 @@
-# Coding and Documenting
+# Documenting
 
+#### Markdown
 * [The Ultimate Markdown Cheat Sheet][markdown_ultimate_cheat_sheet]
   * [Tables][markdown_ultimate_cheat_sheet_tables]
 
 [markdown_ultimate_cheat_sheet]: https://github.com/lifeparticle/Markdown-Cheatsheet
 [markdown_ultimate_cheat_sheet_tables]: https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file#tables
 
+#### Conventional Commits
+* [Free Code Camp][git_log_messages]
+  * [conventionalcommits.org]
+    
+[git_log_messages]: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/#:~:text=feat%20%E2%80%93%20a%20new%20feature%20is,bug%20nor%20adds%20a%20feature
+[conventionalcommits.org]: https://www.conventionalcommits.org/en/v1.0.0/
+  
 
 # 42 - Organizing
 
