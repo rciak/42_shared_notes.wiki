@@ -4,13 +4,16 @@ Last edit: 02.06.2024
 
 ## Learning materials
 
+**Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ characters.
 
-| Link       | Minishell |
-| ---------- | :-------- |
-|            |           | 
-|            |           |
-|            |           |
-|            |           |
+| Link                                  | Short description | Minishell |
+| ----------                            | :---------------- | :-------: |
+| [Shell Command Language][sh_com_lang] | Intro to sh       |     ✅    | 
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+
+[sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 
 ## Testing
 
