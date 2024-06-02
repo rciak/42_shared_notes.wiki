@@ -1,6 +1,9 @@
-# Learning materials for 42 Projects
+# 42 Projects
 
-Created on 31.05.2024
+Last edit: 02.06.2024
+
+## Learning materials
+
 
 | Link       | Minishell |
 | ---------- | :-------- |
@@ -9,6 +12,11 @@ Created on 31.05.2024
 |            |           |
 |            |           |
 
+## Testing
+
+* [42_tests][tests_benni] by Benjamin Pöchlauer
+
+[tests_benni]: https://github.com/poechlauerbe/42_tests
 
 
 
