@@ -51,27 +51,26 @@ in the subsequent tables.
 
 ## Evaluating and Testing
 
-| Link                                  | Short description    | Minishell  |
-| ------------------------------------- | :----------------    | :-------:  |
-| [42_tests][tests_benni]               | Test Collection²     |     ✅     | 
-| [improved-eval-sheets][testcases_arthur] | Some Testcases³   |     ✅     |
-|                                       |  |           |
-|                                       |  |           |
-|                                       |  |           |
-|                                       |  |           |
+| Link                                  | Short description         | Minishell  |
+| ------------------------------------- | :----------------         | :-------:  |
+| [42_tests][tests_benni]               | Ideas and Tests for Evals |     ✅     | 
+| [improved-eval-sheets][testcases_arthur] | Some Testcases³        |     ✅     |
+|                                       |                           |            |
+| [zstenger93][zstenger93_minishell_tester]| Big Minishell Tester   |     ✅     |
+| [Minishell Tester][lea_minishell_tester] | Fork by Lea Yeh        |     ✅     |
+| [Lukas Kuhn][mtester_lk]              | Another Minishell Tester  |     ✅     |
 |                                       |  |           |
 |                                       |  |           |
 |                                       |  |           |
 
-[zstenger93][zstenger93_minishell_tester] 
+ 
 
 ² by Benjamin Pöchlauer  
 ³ by Arthur Bied-Charreton
 
 
 * 
-* [Minishell Tester][lea_minishell_tester] Variante von Lea
-* [Lukas Kuhn][mtester_lk]
+* 
 
 
 [zstenger93_minishell_tester]: https://github.com/zstenger93/42_minishell_tester
