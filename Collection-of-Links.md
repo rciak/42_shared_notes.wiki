@@ -1,30 +1,34 @@
-# 42
+# Coding and Documenting
 
-## Organization and Information
+* [The Ultimate Markdown Cheat Sheet][markdown_ultimate_cheat_sheet]
+  * [Tables][markdown_ultimate_cheat_sheet_tables]
+
+[markdown_ultimate_cheat_sheet]: https://github.com/lifeparticle/Markdown-Cheatsheet
+[markdown_ultimate_cheat_sheet_tables]: https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file#tables
+
+
+# 42 - Organizing
 
 * [Find peers][find_peers]
 
-
 [find_peers]: https://find-peers.codam.nl/Vienna
 
-## Projects
-
-Last edit: 02.06.2024
+# 42 - Projects
 
 ## Learning materials
 
 **Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ characters.
 
-| Link                                  | Short description       | Minishell         |
-| ------------------------------------- | :----------------       | :-------:         |
-| [Shell Command Language][sh_com_lang] | Intro to sh             |     ✅            | 
-| [Mastering-42][haglobah_mastering_42] | Tutorial collection[^1] |           |
+
+
+| Link                                  | Short description    | Minishell  |
+| ------------------------------------- | :----------------    | :-------:  |
+| [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
+| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
 |                                       |  |           |
 |                                       |  |           |
 
-### Annotations and footnotes
-
-* [^1]: by haglobah
+¹ by haglobah
 
 
 
@@ -40,4 +44,9 @@ Last edit: 02.06.2024
 [testcases_arthur]: https://github.com/42evaluations/improved-eval-sheets
 
 
+# Miscellaneous
+ 
+
+# Timestamp
+This page was last edited on 02.06.2024
 
