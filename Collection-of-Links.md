@@ -33,7 +33,7 @@
 | ------------------------------------- | :----------------    | :-------:  |
 | [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
-|                                       |  |           |
+| [Readme Lea][Lea_minishell_readme]    | Readme by Lea Yeh    |     ✅     |
 |                                       |  |           |
 
 ¹ by haglobah
@@ -42,6 +42,8 @@
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
+[Lea_minishell_readme]: https://github.com/LeaYeh/minishell
+
 
 ## Testing
 
