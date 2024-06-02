@@ -1,7 +1,9 @@
 # Learning git
 
+* [Git Tutorials][w3schools_git] on W3 Schools
 * A [game][ohmygit] to learn git.
 
+[w3schools_git]: https://www.w3schools.com/git/default.asp
 [ohmygit]: https://ohmygit.org/
 
 
