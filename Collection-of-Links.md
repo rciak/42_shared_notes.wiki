@@ -23,38 +23,67 @@
 
 # 42 - Projects
 
-## Learning materials
+**Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ 
+in the subsequent tables.
 
-**Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ characters.
-
+## Materials for Learning and Lookup
 
 
 | Link                                  | Short description    | Minishell  |
 | ------------------------------------- | :----------------    | :-------:  |
 | [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
-| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
+| [Bash Manual][bash_manual]            | GNU Bash Manual      |     ✅     |
 | [Readme Lea][Lea_minishell_readme]    | Readme by Lea Yeh    |     ✅     |
+|                                       |                      |            |
+| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
 | [Topics: Minishell][topics_minishell] | Collection           |     ✅     |
-|                                       |  |           |
 |                                       |  |           |
 |                                       |  |           |
 
 ¹ by haglobah
 
-
+[sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
+[bash_manual]: https://www.gnu.org/software/bash/
+[Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
-[sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
-[Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 [topics_minishell]: https://github.com/topics/minishell
 
-## Testing
+## Evaluating and Testing
 
-* [42_tests][tests_benni]
-* [improved-eval-sheets][testcases_arthur]
+| Link                                  | Short description    | Minishell  |
+| ------------------------------------- | :----------------    | :-------:  |
+| [42_tests][tests_benni]               | Test Collection²     |     ✅     | 
+| [improved-eval-sheets][testcases_arthur] | Some Testcases³   |     ✅     |
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+|                                       |  |           |
+
+[zstenger93][zstenger93_minishell_tester] 
+
+² by Benjamin Pöchlauer  
+³ by Arthur Bied-Charreton
+
+
+* 
+* [Minishell Tester][lea_minishell_tester] Variante von Lea
+* [Lukas Kuhn][mtester_lk]
+
+
+[zstenger93_minishell_tester]: https://github.com/zstenger93/42_minishell_tester
+[lea_minishell_tester]: https://github.com/LeaYeh/42_minishell_tester
+[mtester_lk]: https://github.com/LucasKuhn/minishell_tester
+
+* 
+* 
 
 [tests_benni]: https://github.com/poechlauerbe/42_tests
 [testcases_arthur]: https://github.com/42evaluations/improved-eval-sheets
+
 
 
 # Miscellaneous
