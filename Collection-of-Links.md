@@ -26,7 +26,7 @@
 **Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ 
 in the subsequent tables.
 
-## Materials for Learning and Lookup
+## Materials for Lookup, Concepts and Learning
 
 
 | Link                                  | Short description    | Minishell  |
@@ -34,7 +34,9 @@ in the subsequent tables.
 | [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
 | [Bash Manual][bash_manual]            | GNU Bash Manual      |     ✅     |
 | [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C    |     ✅     |
+|                                       |                      |            |
 | [Readme Lea][Lea_minishell_readme]    | Readme by Lea Yeh    |     ✅     |
+| [Dias: Lexer and Parser][twagger_mish]| Readme by twagger    |     ✅     |
 |                                       |                      |            |
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
 | [Topics: Minishell][topics_minishell] | Collection           |     ✅     |
@@ -42,6 +44,7 @@ in the subsequent tables.
 |                                       |  |           |
 
 ¹ by haglobah
+  
 
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 [bash_manual]: https://www.gnu.org/software/bash/
@@ -49,6 +52,8 @@ in the subsequent tables.
 [Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
+[twagger_mish]: https://github.com/twagger/minishell
+
 [topics_minishell]: https://github.com/topics/minishell
 
 ## Evaluating and Testing
