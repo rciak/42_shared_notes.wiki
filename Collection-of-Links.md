@@ -26,7 +26,7 @@
 **Preliminary remark:** Whether a link is likely usefull for a project or not is indicated by the ✅ and ❌ 
 in the subsequent tables.
 
-## Materials for Lookup, Concepts and Learning
+## Materials for Lookup and Learning
 
 
 | Link                                  | Short note                | Minishell  |
@@ -40,8 +40,6 @@ in the subsequent tables.
 |                                       |                           |            |
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |
 | [Topics: Minishell][topics_minishell] | Collection                |     ✅     |
-|                                       |  |           |
-|                                       |  |           |
 
 ¹ by haglobah
   
@@ -66,10 +64,9 @@ in the subsequent tables.
 |                                       |                           |            |
 | [zstenger93][zstenger93_minishell_tester]| Big Minishell Tester   |     ✅     |
 | [Minishell Tester][lea_minishell_tester] | Fork by Lea Yeh        |     ✅     |
-| [Lukas Kuhn][mtester_lk]              | Another Minishell Tester  |     ✅     |
-|                                       |  |           |
-|                                       |  |           |
-|                                       |  |           |
+| [thallard][thallard_minishell_tester] | own tests easy to add?!   |     ✅     |
+| [Lukas Kuhn][kuhn_minishell_tester]   | Another Minishell Tester  |     ✅     |
+
 
  
 
@@ -83,7 +80,8 @@ in the subsequent tables.
 
 [zstenger93_minishell_tester]: https://github.com/zstenger93/42_minishell_tester
 [lea_minishell_tester]: https://github.com/LeaYeh/42_minishell_tester
-[mtester_lk]: https://github.com/LucasKuhn/minishell_tester
+[thallard_minishell_tester]: https://github.com/thallard/minishell_tester
+[kuhn_minishell_tester]: https://github.com/LucasKuhn/minishell_tester
 
 * 
 * 
