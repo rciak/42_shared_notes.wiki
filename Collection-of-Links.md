@@ -30,7 +30,7 @@ in the subsequent tables.
 
 
 | Link                                  | Short note                | Minishell  |
-| ------------------------------------- | :----------------         | :-------:  |
+| ------------------------------------- | :------------------------ | :--------: |
 | [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     | 
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |
 | [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |
@@ -57,8 +57,8 @@ in the subsequent tables.
 
 ## Evaluating and Testing
 
-| Link                                  | Short description         | Minishell  |
-| ------------------------------------- | :----------------         | :-------:  |
+| Link                                  | Short note                | Minishell  |
+| ------------------------------------- | :------------------------ | :-------:  |
 | [42_tests][tests_benni]               | Ideas and Tests for Evals |     ✅     | 
 | [improved-eval-sheets][testcases_arthur] | Some Testcases³        |     ✅     |
 |                                       |                           |            |
@@ -67,27 +67,17 @@ in the subsequent tables.
 | [thallard][thallard_minishell_tester] | own tests easy to add?!   |     ✅     |
 | [Lukas Kuhn][kuhn_minishell_tester]   | Another Minishell Tester  |     ✅     |
 
-
- 
-
 ² by Benjamin Pöchlauer  
 ³ by Arthur Bied-Charreton
 
-
-* 
-* 
-
+[tests_benni]: https://github.com/poechlauerbe/42_tests
+[testcases_arthur]: https://github.com/42evaluations/improved-eval-sheets
 
 [zstenger93_minishell_tester]: https://github.com/zstenger93/42_minishell_tester
 [lea_minishell_tester]: https://github.com/LeaYeh/42_minishell_tester
 [thallard_minishell_tester]: https://github.com/thallard/minishell_tester
 [kuhn_minishell_tester]: https://github.com/LucasKuhn/minishell_tester
 
-* 
-* 
-
-[tests_benni]: https://github.com/poechlauerbe/42_tests
-[testcases_arthur]: https://github.com/42evaluations/improved-eval-sheets
 
 
 
