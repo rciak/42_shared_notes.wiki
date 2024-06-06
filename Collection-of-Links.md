@@ -29,17 +29,17 @@ in the subsequent tables.
 ## Materials for Lookup, Concepts and Learning
 
 
-| Link                                  | Short description    | Minishell  |
-| ------------------------------------- | :----------------    | :-------:  |
-| [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
-| [Bash Manual][bash_manual]            | GNU Bash Manual      |     ✅     |
-| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C    |     ✅     |
-|                                       |                      |            |
-| [Readme Lea][Lea_minishell_readme]    | Readme by Lea Yeh    |     ✅     |
-| [Dias: Lexer and Parser][twagger_mish]| Readme by twagger    |     ✅     |
-|                                       |                      |            |
-| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
-| [Topics: Minishell][topics_minishell] | Collection           |     ✅     |
+| Link                                  | Short note                | Minishell  |
+| ------------------------------------- | :----------------         | :-------:  |
+| [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     | 
+| [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |
+| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |
+|                                       |                           |            |
+| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |
+| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |
+|                                       |                           |            |
+| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |
+| [Topics: Minishell][topics_minishell] | Collection                |     ✅     |
 |                                       |  |           |
 |                                       |  |           |
 
@@ -50,9 +50,10 @@ in the subsequent tables.
 [bash_manual]: https://www.gnu.org/software/bash/
 [agavrel_42cs]: https://github.com/agavrel/42_CheatSheet
 [Lea_minishell_readme]: https://github.com/LeaYeh/minishell
+[twagger_mish_readme]: https://github.com/twagger/minishell
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
-[twagger_mish]: https://github.com/twagger/minishell
+
 
 [topics_minishell]: https://github.com/topics/minishell
 
