@@ -33,6 +33,7 @@ in the subsequent tables.
 | ------------------------------------- | :----------------    | :-------:  |
 | [Shell Command Language][sh_com_lang] | Intro to sh          |     ✅     | 
 | [Bash Manual][bash_manual]            | GNU Bash Manual      |     ✅     |
+| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C    |     ✅     |
 | [Readme Lea][Lea_minishell_readme]    | Readme by Lea Yeh    |     ✅     |
 |                                       |                      |            |
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹ |     ✅     |
@@ -44,6 +45,7 @@ in the subsequent tables.
 
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 [bash_manual]: https://www.gnu.org/software/bash/
+[agavrel_42cs]: https://github.com/agavrel/42_CheatSheet
 [Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
