@@ -14,6 +14,14 @@
 [git_log_messages]: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/#:~:text=feat%20%E2%80%93%20a%20new%20feature%20is,bug%20nor%20adds%20a%20feature
 [conventionalcommits.org]: https://www.conventionalcommits.org/en/v1.0.0/
   
+# Learning Platforms
+
+* [Udemy][udemy]
+  * [Git][udemy_git]
+
+   [udemy]: https://www.udemy.com/
+   [udemy_git]: https://www.udemy.com/cart/subscribe/course/3889728/
+
 
 # 42 - Organizing
 
