@@ -13,7 +13,16 @@
     
 [git_log_messages]: https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/#:~:text=feat%20%E2%80%93%20a%20new%20feature%20is,bug%20nor%20adds%20a%20feature
 [conventionalcommits.org]: https://www.conventionalcommits.org/en/v1.0.0/
-  
+
+# Articles
+
+* [10 Best AI Coding Assistant tools][blog_10_Best_AI_Coding] by the *CodiumAI Team*, (re?)published on 07.05.2024 (13 min read)  
+  [Condensed version]
+
+[blog_10_Best_AI_Coding]: https://www.codium.ai/blog/10-best-ai-coding-assistant-tools-in-2023/
+
+  https://github.com/rciak/42_shared_notes/wiki/10-Best-AI-Coding-Assistant-Tools-in-2024
+
 # Learning Platforms
 
 * [Udemy][udemy]
