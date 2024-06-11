@@ -75,7 +75,7 @@
 ## Key features
 * Code Suggestions
 * Function Completion
-* **Documentation Generation**
+* Documentation Generation
 * Security Scanning
 * Language and IDE Integration
 * IDE Integration
