@@ -11,14 +11,18 @@
 
 ## Key features
 
-* Precise code suggestions: 
-* Code explanation: 
-* Automated test generation:Pricing
-* 
-* 
-* 
-* 
-* 
+* Precise code suggestions
+* Code explanation
+* Automated test generation
+* Code behavior coverage
+* Streamlined collaboration
+* Seamless implementation
+* Multiple language and IDE support
+
+## Pricing
+* *Free* for single person: 0$ / month
+* teams: 19$ / (user and month)
+
 The pricing of CodiumAI offers free code integrity for developers at $0/user per month, while teams can access optimized collaboration for $19/user per month.
 
 
