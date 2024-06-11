@@ -17,11 +17,11 @@
 # Articles
 
 * [10 Best AI Coding Assistant tools][blog_10_Best_AI_Coding] by the *CodiumAI Team*, (re?)published on 07.05.2024 (13 min read)  
-  [Condensed version]
+  [[Own Notes]][own_blog_10_Best_AI_Coding] (Condensed)
 
 [blog_10_Best_AI_Coding]: https://www.codium.ai/blog/10-best-ai-coding-assistant-tools-in-2023/
+[own_blog_10_Best_AI_Coding]: https://github.com/rciak/42_shared_notes/wiki/10-Best-AI-Coding-Assistant-Tools-in-2024
 
-  https://github.com/rciak/42_shared_notes/wiki/10-Best-AI-Coding-Assistant-Tools-in-2024
 
 # Learning Platforms
 
