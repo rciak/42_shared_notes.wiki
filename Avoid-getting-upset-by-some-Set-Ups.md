@@ -10,7 +10,7 @@ This page gives some hints for installing the following tools:
 *Section updated on: 22.06.2024*
 
 ## Benefits:
-* Get visual overview of connection between function: See calling diagrams
+* Get visual overview of connection between function: Generate and see calling diagrams
 
 ## SETUP on 42 Vienna machines:
 1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
