@@ -1,13 +1,28 @@
 # Overview
 
-This page gives some help in installation of the following usefull tools:
+This page gives some hints for installing the following tools:
 
-* [Meld](#Meld): A graphical difftool that combines nice with git.
-* [cflow and dot](#cflow and dot)
 
-# <\a name > cflow and dot
+* [cflow and dot](#cflow_and_dot): Get more overview over C-Code by caller diagrams 
+* [Meld](#meld): A graphical difftool that combines nicely with git.
 
-# Meld
+# <a name="cflow_and_dot"></a> cflow and dot
+*Section updated on: 22.06.2024*
+
+## SETUP on 42 Vienna machines:
+1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
+```
+wget https://raw.githubusercontent.com/PanoramixDeDruide/Codam_apt/main/INSTALL.sh && chmod +x INSTALL.sh && ./INSTALL.sh
+```
+2. Install cflow and graphbiz (containing dot program)
+```
+capt install cflow
+capt install graphviz
+dot -c
+```
+
+
+# <a name="meld"></a> Meld
 
 ## Benefits:
 * Shows differences between folders and files
