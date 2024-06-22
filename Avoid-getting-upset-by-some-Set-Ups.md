@@ -11,16 +11,35 @@ This page gives some hints for installing the following tools:
 
 ## SETUP on 42 Vienna machines:
 1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
-```
-wget https://raw.githubusercontent.com/PanoramixDeDruide/Codam_apt/main/INSTALL.sh && chmod +x INSTALL.sh && ./INSTALL.sh
-```
-2. Install cflow and graphbiz (containing dot program)
-```
-capt install cflow
-capt install graphviz
-dot -c
-```
 
+    ```
+    wget https://raw.githubusercontent.com/PanoramixDeDruide/Codam_apt/main/INSTALL.sh && chmod +x INSTALL.sh && ./INSTALL.sh
+    ```
+2. Install **cflow** and **graphbiz** (containing dot program)
+
+    ```
+    capt install cflow
+    capt install graphviz
+    dot -c
+    ```
+When compiling a C-Project with makefiles it is convenient to do also another step:
+
+3. Create a **make diagram** rule
+    * Add (if not yet there) a Makefile Variable `SRCS` to your `Makefile` and store in there all project files that contain C-Code.
+    * Then add all or some of the following sample Makefile rules:
+
+      ```
+      diagram_text:					
+      	cflow -i x --omit-arguments -f dot $(SRCS)
+
+      diagram_text2:					
+      	cflow --omit-arguments -f dot $(SRCS)
+						
+      diagram:
+      	cflow --main=main --depth=2 --omit-arguments -f dot $(SRCS) | dot -Txlib
+      ```
+    * run one the rule, e.g. `make diagram`  
+      **Modify** `--main=main` and `depth=2` to your needs, cf. 
 
 # <a name="meld"></a> Meld
 
