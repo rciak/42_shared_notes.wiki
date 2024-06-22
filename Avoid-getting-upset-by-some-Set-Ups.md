@@ -9,6 +9,9 @@ This page gives some hints for installing the following tools:
 # <a name="cflow_and_dot"></a> cflow and dot
 *Section updated on: 22.06.2024*
 
+## Benefits:
+* Get visual overview of connection between function: See calling diagrams
+
 ## SETUP on 42 Vienna machines:
 1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
 
