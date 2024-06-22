@@ -3,7 +3,7 @@
 This page gives some hints for installing the following tools:
 
 
-* [cflow and dot](#cflow_and_dot): Get more overview over C-Code by caller diagrams 
+* [cflow and dot](#cflow_and_dot): Get overview over C-Code by caller diagrams 
 * [Meld](#meld): A graphical difftool that combines nicely with git.
 
 # <a name="cflow_and_dot"></a> cflow and dot
@@ -15,7 +15,7 @@ This page gives some hints for installing the following tools:
     ```
     wget https://raw.githubusercontent.com/PanoramixDeDruide/Codam_apt/main/INSTALL.sh && chmod +x INSTALL.sh && ./INSTALL.sh
     ```
-2. Install **cflow** and **graphbiz** (containing dot program)
+2. Install **cflow** and **graphviz** (containing dot program)
 
     ```
     capt install cflow
@@ -38,8 +38,11 @@ When compiling a C-Project with makefiles it is convenient to do also another st
       diagram:
       	cflow --main=main --depth=2 --omit-arguments -f dot $(SRCS) | dot -Txlib
       ```
-    * run one the rule, e.g. `make diagram`  
-      **Modify** `--main=main` and `depth=2` to your needs, cf. 
+    * Make these rules `.PHONY`
+    * run one the rule, e.g. `make diagram`
+      * **Modify** `--main=main` and `--depth=2` to your needs, cf. [Options for cflow][cflow_options].
+
+[cflow_options]: https://www.gnu.org/software/cflow/manual/html_node/Options.html#Options
 
 # <a name="meld"></a> Meld
 
