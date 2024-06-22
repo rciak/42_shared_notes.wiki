@@ -1,3 +1,5 @@
+*Last edited on 22.06.2024*
+
 # Documenting
 
 ## Tools
@@ -111,7 +113,4 @@ in the subsequent tables.
 # Buffer: for not yet sorted in links...
 
 
-
-# Timestamp
-This page was last edited on 06.06.2024
 
