@@ -2,7 +2,9 @@
 
 ## Tools
 
-* [Generate Diagrams from C Code][video_cflow]
+* Generate Call Diagrams from C Code: GNU cflow and graphviz:dot
+  * [Notes on 42_shared_notes]
+  * [Video][video_cflow]
 
 [video_cflow]: https://www.youtube.com/watch?v=p8sC9k1UhmE
 
