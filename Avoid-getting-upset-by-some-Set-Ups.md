@@ -39,7 +39,7 @@ When compiling a C-Project with makefiles it is convenient to do also another st
       	cflow --main=main --depth=2 --omit-arguments -f dot $(SRCS) | dot -Txlib
       ```
     * Make these rules `.PHONY`
-    * run one the rule, e.g. `make diagram`
+    * run one of the rules, e.g. `make diagram`
       * **Modify** `--main=main` and `--depth=2` to your needs, cf. [Options for cflow][cflow_options].
 
 [cflow_options]: https://www.gnu.org/software/cflow/manual/html_node/Options.html#Options
