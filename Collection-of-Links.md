@@ -56,17 +56,19 @@ in the subsequent tables.
 ## Materials for Lookup and Learning
 
 
-| Link                                  | Short note                | Minishell  |
-| ------------------------------------- | :------------------------ | :--------: |
-| [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     | 
-| [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |
-| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |
-|                                       |                           |            |
-| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |
-| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |
-|                                       |                           |            |
-| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |
-| [Topics: Minishell][topics_minishell] | Collection                |     ✅     |
+| Link                                  | Short note                | Minishell  | Pipex |
+| ------------------------------------- | :------------------------ | :--------: | :---: |
+| [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     |   ❌? |
+| [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? | 
+| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌  |
+|                                       |                           |            |       |
+| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |   ❌  |
+| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |   ❌  |
+|                                       |                           |            |       |
+| [Guide to Pipex][guide_to_pipex]      | Includes common mistakes! |     ✅     |   ✅  |
+|                                       |                           |            |       |
+| [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |   ✅  |
+| [Topics: Minishell][topics_minishell] | Collection                |     ✅     |   ❌? |
 
 ¹ by haglobah
   
@@ -77,9 +79,9 @@ in the subsequent tables.
 [Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 [twagger_mish_readme]: https://github.com/twagger/minishell
 
+[guide_to_pipex]: https://reactive.so/post/42-a-comprehensive-guide-to-pipex
+
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
-
-
 [topics_minishell]: https://github.com/topics/minishell
 
 ## Evaluating and Testing
