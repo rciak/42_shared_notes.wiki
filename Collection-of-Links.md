@@ -60,10 +60,10 @@ in the subsequent tables.
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? | 
-| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌  |
+| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌?  |
 |                                       |                           |            |       |
-| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |   ❌  |
-| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |   ❌  |
+| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |   ❌? |
+| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Guide to Pipex][guide_to_pipex]      | Includes common mistakes! |     ✅     |   ✅  |
 |                                       |                           |            |       |
