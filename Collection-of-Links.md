@@ -5,9 +5,10 @@
 ## Tools
 
 * Generate Call Diagrams from C Code: GNU cflow and graphviz:dot
-  * [Notes on 42_shared_notes]
+  * [Notes on 42_shared_notes][42_shared_notes_cflow_and_dots]
   * [Video][video_cflow]
 
+[42_shared_notes_cflow_and_dots]: https://github.com/rciak/42_shared_notes/wiki/Avoid-getting-upset-by-some-Set-Ups#-cflow-and-dot
 [video_cflow]: https://www.youtube.com/watch?v=p8sC9k1UhmE
 
 #### Markdown
