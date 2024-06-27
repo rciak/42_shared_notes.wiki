@@ -67,6 +67,6 @@ When compiling a C-Project with makefiles it is convenient to do also another st
   * *Download* the provided [configuration file][gitconfig_file] for git
   * *Move the file* to your **home directory**
   * *Rename* it to  -->  `.gitconfig`  <--  (note the dot!) ***unless the filename is already used!***
-  * *Open* the file and **adopt user name and Emailaddress** - they will be used by git when you commit something
+  * If you wish: *Open* the file and decomment and **adopt user name and Emailaddress** - they will be used by git when you commit something
 
 [gitconfig_file]: https://github.com/rciak/42_shared_notes/blob/main/meld/ADOPT_and_RENAME_ME_gitconfig
