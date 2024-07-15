@@ -1,4 +1,4 @@
-*Last edited on 22.06.2024*
+*Last edited on 15.07.2024*
 
 # Documenting
 
@@ -56,20 +56,22 @@ in the subsequent tables.
 
 ## Materials for Lookup and Learning
 
-Probably the [Intro Article][bash_intro] by Jarret B is a good start.
+Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
 
 
 | Link                                  | Short note                | Minishell  | Pipex |
 | ------------------------------------- | :------------------------ | :--------: | :---: |
-| [Shell Command Language][sh_com_lang] | Intro to sh               |     ✅     |   ❌? |
-| [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? | 
-| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌? |
+| [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
+| [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
 |                                       |                           |            |       |
+| [Wiki Greg: Compact Intro][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
 | [Intro Article Jarret B][bash_intro]  |**Command-line Processing**|     ✅     |   ❌? |
 | [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |   ❌? |
 | [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Guide to Pipex][guide_to_pipex]      | Includes common mistakes! |     ✅     |   ✅  |
+|                                       |                           |            |       |
+| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |   ✅  |
 | [Topics: Minishell][topics_minishell] | Collection                |     ✅     |   ❌? |
@@ -78,14 +80,16 @@ Probably the [Intro Article][bash_intro] by Jarret B is a good start.
   
 
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
-[bash_manual]: https://www.gnu.org/software/bash/
-[agavrel_42cs]: https://github.com/agavrel/42_CheatSheet
+[bash_manual]: https://www.gnu.org/software/bash/manual/
 
+[cmpt_intro]: https://mywiki.wooledge.org/BashParser
 [bash_intro]: https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
 [Lea_minishell_readme]: https://github.com/LeaYeh/minishell
 [twagger_mish_readme]: https://github.com/twagger/minishell
 
 [guide_to_pipex]: https://reactive.so/post/42-a-comprehensive-guide-to-pipex
+
+[agavrel_42cs]: https://github.com/agavrel/42_CheatSheet
 
 [haglobah_mastering_42]: https://haglobah.github.io/Mastering-42/
 [topics_minishell]: https://github.com/topics/minishell
