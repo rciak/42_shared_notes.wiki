@@ -64,14 +64,14 @@ Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
 |                                       |                           |            |       |
-| [Wiki Greg: Compact Intro][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
-| [Intro Article Jarret B][bash_intro]  |**Command-line Processing**|     ✅     |   ❌? |
-| [Readme Lea][Lea_minishell_readme]    | Deep, *CI/CD Framework*   |     ✅     |   ❌? |
-| [Readme twagger][twagger_mish_readme] | Dia's: Lexer & Parser     |     ✅     |   ❌? |
+| [Compact Intro, Wiki Greg][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
+| [Intro Article, Jarret B][bash_intro] |**Command-line Processing**|     ✅     |   ❌? |
+| [Readme, Lea][Lea_minishell_readme]   | Deep, *CI/CD Framework*   |     ✅     |   ❌? |
+| [Readme, twagger][twagger_mish_readme]| Dia's: Lexer & Parser     |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Guide to Pipex][guide_to_pipex]      | Includes common mistakes! |     ✅     |   ✅  |
 |                                       |                           |            |       |
-| [Agavrel: 42 Cheatsheet][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌? |
+| [42 Cheatsheet, Agavrel][agavrel_42cs]| 42 and 50 years C         |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Mastering-42][haglobah_mastering_42] | Tutorial collection¹      |     ✅     |   ✅  |
 | [Topics: Minishell][topics_minishell] | Collection                |     ✅     |   ❌? |
