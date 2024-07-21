@@ -58,15 +58,23 @@ in the subsequent tables.
 
 **Notes**: 
 * Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
-* The Entry for *Bash Man Page* has been taken from the collection on 28.06.2024; it has been replaced by the [Manual Reference for 
-Bash 5.2][ref_bash_5_2] where the Definitions section
-is longer and likely more correct:  
-The notion of a *token* and a *word* are distinguished, in contrast to the Bash Manual (GNU bash, version 5.1.16(1)-release (x86_64-pc-linux-gnu), where the definitions section reads like that they are synonyms.)
+* More Details can be found in the [Annotated Bash Manual (Minishell Edition)][annotated_man], 
+  which has Highlightings for Minishell and partially clickable Annotations. Checkout the first blue Annotation.
+  It is based on the slightly older Bash Reference Manual for Bash Version 5.1.
+* A word of warning regarding the *Bash Man Page* the Definitions section in there seems weird; the one in the Bash (Reference) Manual below
+  is longer and likely more correct:  
+  The notion of a *token* and a *word* are distinguished, in contrast to the Bash Man Page (GNU bash, version 5.1.16(1)-release (x86_64-pc- 
+  linux-gnu), where the definitions section reads like that they are synonyms.)
+
+* TEST: [Annotated Bash Manual](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
+* [English - Bash 5.1: Minishell Edition 1.0](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
+
 
 | Link                                  | Short note                | Minishell  | Pipex |
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
+| [Annotated Bash Manual](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf) | **Minishell Edition**     |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Compact Intro, Wiki Greg][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
 | [Intro Article, Jarret B][bash_intro] |**Command-line Processing**|     ✅     |   ❌? |
@@ -85,6 +93,7 @@ The notion of a *token* and a *word* are distinguished, in contrast to the Bash 
 
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 [bash_manual]: https://www.gnu.org/software/bash/manual/
+[ann_bash_ref]: (./files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
 
 [cmpt_intro]: https://mywiki.wooledge.org/BashParser
 [bash_intro]: https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
