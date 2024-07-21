@@ -74,7 +74,7 @@ in the subsequent tables.
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
-| [Annotated Bash Manual](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf) | **Minishell Edition**     |     ✅     |   ❌? |
+| [Annotated Bash Manual][ann_ref_man]  | **Minishell Edition**     |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Compact Intro, Wiki Greg][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
 | [Intro Article, Jarret B][bash_intro] |**Command-line Processing**|     ✅     |   ❌? |
@@ -93,7 +93,7 @@ in the subsequent tables.
 
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 [bash_manual]: https://www.gnu.org/software/bash/manual/
-[ann_bash_ref]: (./files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
+[ann_ref_man]:(./files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
 
 [cmpt_intro]: https://mywiki.wooledge.org/BashParser
 [bash_intro]: https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
