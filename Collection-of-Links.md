@@ -1,4 +1,4 @@
-*Last edited on 15.07.2024*
+*Last edited on 21.07.2024*
 
 # Documenting
 
@@ -56,8 +56,12 @@ in the subsequent tables.
 
 ## Materials for Lookup and Learning
 
-Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
-
+**Notes**: 
+* Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
+* The Entry for *Bash Man Page* has been taken from the collection on 28.06.2024; it has been replaced by the [Manual Reference for 
+Bash 5.2][ref_bash_5_2] where the Definitions section
+is longer and likely more correct:  
+The notion of a *token* and a *word* are distinguished, in contrast to the Bash Manual (GNU bash, version 5.1.16(1)-release (x86_64-pc-linux-gnu), where the definitions section reads like that they are synonyms.)
 
 | Link                                  | Short note                | Minishell  | Pipex |
 | ------------------------------------- | :------------------------ | :--------: | :---: |
