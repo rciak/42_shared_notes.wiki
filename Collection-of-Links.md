@@ -58,8 +58,8 @@ in the subsequent tables.
 
 **Notes**: 
 * Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
-* More Details can be found in the [Annotated Bash Manual (Minishell Edition)][annotated_man], 
-  which has Highlightings for Minishell and partially clickable Annotations. Checkout the first blue Annotation.
+* More Details can be found in the [Annotated Bash Manual (Minishell Edition)][ann_ref_man], 
+  which has Highlightings for Minishell and partially clickable Annotations, cf. the first blue Annotation.
   It is based on the slightly older Bash Reference Manual for Bash Version 5.1.
 * A word of warning regarding the *Bash Man Page* the Definitions section in there seems weird; the one in the Bash (Reference) Manual below
   is longer and likely more correct:  
