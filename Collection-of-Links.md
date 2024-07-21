@@ -66,10 +66,6 @@ in the subsequent tables.
   The notion of a *token* and a *word* are distinguished, in contrast to the Bash Man Page (GNU bash, version 5.1.16(1)-release (x86_64-pc- 
   linux-gnu), where the definitions section reads like that they are synonyms.)
 
-* TEST: [Annotated Bash Manual](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
-* [English - Bash 5.1: Minishell Edition 1.0](files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf)
-
-
 | Link                                  | Short note                | Minishell  | Pipex |
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
