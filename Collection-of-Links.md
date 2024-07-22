@@ -58,9 +58,12 @@ in the subsequent tables.
 
 **Notes**: 
 * Probably the [Compact Intro][cmpt_intro] on Greg's Wiki and the [Intro Article][bash_intro] by Jarret B are a good start.
-* More Details can be found in the [Annotated Bash Manual (Minishell Edition)][ann_ref_man], 
-  which has Highlightings for Minishell and partially clickable Annotations, cf. the first blue Annotation.
-  It is based on the slightly older Bash Reference Manual for Bash Version 5.1.
+* More Details can be found in the [Annotated Bash (Reference) Manual (Minishell Edition)][ann_ref_man].
+  * It has Highlightings for Minishell and partially clickable Annotations, cf. the first blue Annotation.
+  * It is based on the slightly older Bash Reference Manual for Bash Version 5.1.
+  * It should be **opened with Document Viewer (Evince)**:
+    * Some browsers (including Chrome and Brave) fail to display the annotations completely.
+    * The annotations were created with the Gnome Document Viewer Evince Version.
 * A word of warning regarding the *Bash Man Page* the Definitions section in there seems weird; the one in the Bash (Reference) Manual below
   is longer and likely more correct:  
   The notion of a *token* and a *word* are distinguished, in contrast to the Bash Man Page (GNU bash, version 5.1.16(1)-release (x86_64-pc- 
