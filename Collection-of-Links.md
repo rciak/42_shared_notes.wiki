@@ -70,7 +70,7 @@ in the subsequent tables.
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
-| [Annotated Bash Manual][ann_ref_man]  | **Minishell Edition**     |     ✅     |   ❌? |
+| [Annotated Bash Manual][ann_ref_man]  | **Minishell Edition**<br/>Browsers can miss some annotations<br/>--> Open with Document Viewer (Evince) instead!|     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Compact Intro, Wiki Greg][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
 | [Intro Article, Jarret B][bash_intro] |**Command-line Processing**|     ✅     |   ❌? |
