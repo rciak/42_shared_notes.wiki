@@ -1,6 +1,6 @@
 **🖖 Welcome to the 42_shared_notes wiki !**
 
-The pages and their sections are linked in the Table of Content, see box to the right. The initial digit of a page's name describes what cathegory the page belongs to:
+The pages and their sections are linked in the Table of Content, see box to the right. The initial digit of a page's name describes what category the page belongs to:
 
 * ***1*** indicates a collection, e.g. 
   * ***1**a Collection of Links* is a collection of links to various topics, and 
