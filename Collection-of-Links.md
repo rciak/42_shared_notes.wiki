@@ -63,7 +63,7 @@ in the subsequent tables.
   * It is based on the slightly older Bash Reference Manual for Bash Version 5.1.
   * It should be **opened with Document Viewer (Evince)**:
     * Some browsers (including Chrome and Brave) fail to display the annotations completely.
-    * The annotations were created with the Gnome Document Viewer Evince Version.
+    * The annotations were created with the Gnome Document Viewer Evince Version 42.3 .
 * A word of warning regarding the *Bash Man Page*: The Definitions section in there seems weird; the one in the Bash (Reference) Manual below
   is longer and likely more correct:  
   The notion of a *token* and a *word* are distinguished, in contrast to the Bash Man Page (GNU bash, version 5.1.16(1)-release (x86_64-pc- 
