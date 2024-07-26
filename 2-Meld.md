@@ -1,14 +1,27 @@
+# In a nutshell: What meld is
+
+* Meld is a quite good **optical diff-tool**, that can be used to *compare* files with *code* or other types of *text*, and even complete *folders*. 
+* It **combines nicely with git**, enhancing *merging / conflict resolution* as well as *viewing/editing differences*.
+
+
 # FEATURES:
-* Shows differences between folders and files
-* Can be combined with git
-      a) Show differences done since the last commit
-      b) Helps in resolving merge conflicts
+* Can be used for **local diffs**: 
+  * Meld shows ***differences between folders and files***, allowing to *copy* or *delete* them *with one click*.
+  * *Editing a file on the way* is possible as well.
+* Can be **combined nicely with git**, enhancing merging and viewing differences: 
+  * ***show differences***, .e.g. those done *since the last commit*, or those
+    that happened to a file *between two specific commits*.
+  * Can be helpful in ***resolving merge conflicts***.
+
 
 # SETUP:
 
 Meld, can be installed via the *42 Package Manager*, cf. the [installation guide][42_sn_install_meld].  
+
+[42_sn_install_meld]: https://github.com/rciak/42_shared_notes/wiki/1b-Avoid-getting-upset-by-some-Set-Ups#setup-on-42-vienna-machines-1
     
-# EXAMPLE OF USAGE - local use (independent of git) :
+# EXAMPLE OF USAGE - local use (independent of git)
+The provided arguments are *sample names* for files or folders. Please **addopt them** to your own stuff!
 
 * Start from console:
         ``` flatpak run --file-forwarding org.gnome.meld ```
@@ -17,10 +30,11 @@ Meld, can be installed via the *42 Package Manager*, cf. the [installation guide
 * Show diffs between two folders:
        ```flatpak run --file-forwarding org.gnome.meld 07_fractol tmp_for_diff_07_fractol```
 
+
 # EXAMPLE OF USAGE - in connection with git :
 
 * Ensure local changes are really like intended before a   git add / git commit  command
-  * *Variant A* (recommended): Please ask me which changed files I would like to see
+  * *Variant A* (recommended¹): Please ask me which changed files I would like to see
        ```git difftool --prompt```
   * *Variant B*: Show me differerences in all  files that have changes
        ```git difftool```
@@ -30,15 +44,4 @@ Meld, can be installed via the *42 Package Manager*, cf. the [installation guide
 * Use meld as mergetool (when a conflict has occured)
       ```git mergetool```
 
-
-
-To start the Difftool **Meld** for local (non git use) purposes: 
-
-* Make sure it is installed on the current computer that you are using, cf. the [installation guide][42_sn_install_meld].
-* Then run
-```
-flatpak run --file-forwarding org.gnome.meld 
-```
-
-
-[42_sn_install_meld]: https://github.com/rciak/42_shared_notes/wiki/1b-Avoid-getting-upset-by-some-Set-Ups#setup-on-42-vienna-machines-1
+**Annotation to ¹**
