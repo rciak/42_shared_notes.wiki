@@ -8,7 +8,7 @@
 * Can be used for **local diffs**: 
   * Meld shows ***differences between folders and files***, allowing to *copy* or *delete* them *with one click*.
   * *Editing a file on the way* is possible as well.
-* Can be **combined nicely with git**, enhancing merging and viewing differences: 
+* Can be **combined nicely with git**, enhancing viewing differences and potentially also merging: 
   * ***show differences***, .e.g. those done *since the last commit*, or those
     that happened to a file *between two specific commits*.
   * Can be helpful in ***resolving merge conflicts***.
@@ -24,12 +24,11 @@ Meld, can be installed via the *42 Package Manager*, cf. the [installation guide
 The provided arguments are *sample names* for files or folders. Please **addopt them** to your own stuff as you need!
 
 * Start from console:
-``` flatpak run --file-forwarding org.gnome.meld ```
-* Show diffs between two files: 
-```flatpak run --file-forwarding org.gnome.meld Makefile ../05_Push_swap/Makefile```
+  ` flatpak run --file-forwarding org.gnome.meld `
+* Show diffs between two files:
+  `flatpak run --file-forwarding org.gnome.meld Makefile ../05_Push_swap/Makefile`
 * Show diffs between two folders:
-
-  ```flatpak run --file-forwarding org.gnome.meld 07_fractol tmp_for_diff_07_fractol```
+  `flatpak run --file-forwarding org.gnome.meld 07_fractol tmp_for_diff_07_fractol`
 
 
 # Examples for use in connection with git
