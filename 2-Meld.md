@@ -14,7 +14,7 @@
   * Can be helpful in ***resolving merge conflicts***.
 
 
-# Setup:
+# Setup
 
 Meld, can be installed via the *42 Package Manager*, cf. the [installation guide][42_sn_install_meld].  
 
