@@ -23,11 +23,11 @@ Meld, can be installed via the *42 Package Manager*, cf. the [installation guide
 # Examples for local use (independent of git)
 The provided arguments are *sample names* for files or folders. Please **addopt them** to your own stuff as you need!
 
-* Start from console:
+* Start from console:  
   ` flatpak run --file-forwarding org.gnome.meld `
-* Show diffs between two files:
+* Show diffs between two files:  
   `flatpak run --file-forwarding org.gnome.meld Makefile ../05_Push_swap/Makefile`
-* Show diffs between two folders:
+* Show diffs between two folders:  
   `flatpak run --file-forwarding org.gnome.meld 07_fractol tmp_for_diff_07_fractol`
 
 
