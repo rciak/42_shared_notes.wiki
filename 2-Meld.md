@@ -32,17 +32,20 @@ The provided arguments are *sample names* for files or folders. Please **addopt 
 
 
 # EXAMPLE OF USAGE - in connection with git :
+The provided arguments are *sample names* for files or folders. Please **addopt them** to your own stuff!
 
 * Ensure local changes are really like intended before a   git add / git commit  command
-  * *Variant A* (recommended): Please ask me which changed files I would like to see
-       ```git difftool --prompt``` or simply, if default¹ is set to it,
-       ```git difftool```
-  * *Variant B*: Show me differerences in all  files that have changes
-       ```git difftool --no-prompt```
-* Show the differences between two different commits (obtain first with git log the two git commit id or their short version)
-      ```git log --oneline --graph --all```
-      ```git difftool --prompt 1d86e2f 207a5ef```
+  * *Variant A* (recommended): Please ask me which changed files I would like to see  
+    `git difftool --prompt` or simply, if default¹ is set to it,  
+    `git difftool`
+  * *Variant B*: Show me differerences in all  files that have changes  
+       `git difftool --no-prompt`
+* Show the differences between two different commits
+  * Show first with git log the two git commit id or their short version, by e.g.  
+    `git log --oneline --graph --all`  
+  * Pick the wanted commits from the printed list, say e.g. 1d86e2f and 207a5ef, and then view the differences for them via the command  
+   `git difftool 1d86e2f 207a5ef`
 * Use meld as mergetool (when a conflict has occured)
-      ```git mergetool```
+  `git mergetool`
 
 ¹ The configuration file provided in [installation guide][42_sn_install_meld] makes this currently (26.07.2024) the default.
