@@ -9,6 +9,6 @@ The Design phase is after the learning / reading phase and just before the imple
 
 ## Preparation: Some stuff from the Bash Reference Manual
 
-The following stems (at least for most parts) from [Annotated Bash Manual][ann_ref_man].
+The following stems (at least for most parts) from the [Annotated Bash Manual][ann_ref_man].
 
 [ann_ref_man]: ./files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf
