@@ -25,8 +25,9 @@ ments, and redirections, from left to right, in the following order.
    (Note: The text does not say anything here if expansion take place or not when the word 
     after the redirection operator is a redirection;
     Actually it depends, e.g. if it is a heredoc redirection or not.)
-3. Redirections are performed as described above.
-4. The text after the ‘=’ in each variable assignment undergoes tilde expansion,
+3. **Redirections are performed** as described above.
+4. (Variable assignments are done only in connection with the *export* builtin)
+   The text after the ‘=’ in each variable assignment undergoes tilde expansion,
    parameter expansion, and quote removal before being assigned to the variable.
 
 If no command name results, redirections are performed, but do not affect the current
