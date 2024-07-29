@@ -69,11 +69,14 @@ in the subsequent tables.
   The notion of a *token* and a *word* are distinguished, in contrast to the Bash Man Page (GNU bash, version 5.1.16(1)-release (x86_64-pc- 
   linux-gnu), where the definitions section reads like that they are synonyms.)
 
+
+
 | Link                                  | Short note                | Minishell  | Pipex |
 | ------------------------------------- | :------------------------ | :--------: | :---: |
 | [Shell Command Language][sh_com_lang] | The Open Group Base Specs.|     ✅     |   ❌? |
 | [Bash Manual][bash_manual]            | GNU Bash Manual           |     ✅     |   ❌? |
 | [Annotated Bash Manual][ann_ref_man]  | **Minishell Edition**<br/>Browsers can miss some annotations --><br/>Open with Document Viewer (Evince) instead!|     ✅     |   ❌? |
+| [Notes Minishell][my_publ_mish_notes] | My own public notes       |     ✅     |   ❌? |
 |                                       |                           |            |       |
 | [Compact Intro, Wiki Greg][cmpt_intro]| **Bash Parsing**, cf. next|     ✅     |   ❌? |
 | [Intro Article, Jarret B][bash_intro] |**Command-line Processing**|     ✅     |   ❌? |
@@ -93,6 +96,7 @@ in the subsequent tables.
 [sh_com_lang]: https://pubs.opengroup.org/onlinepubs/009695399/utilities/xcu_chap02.html#tag_02
 [bash_manual]: https://www.gnu.org/software/bash/manual/
 [ann_ref_man]: ./files/manual-reference-for-Bash_5.1_highlighted_v1.0.pdf
+[my_publ_mish_notes]: https://github.com/rciak/42_shared_notes/wiki/42-C3-Minishell
 
 [cmpt_intro]: https://mywiki.wooledge.org/BashParser
 [bash_intro]: https://www.linux.org/threads/bash-03-%E2%80%93-command-line-processing.38676/
