@@ -5,6 +5,7 @@ The pages and their sections are linked in the Table of Content, see box to the 
 * **1** indicates a collection, e.g. 
   * **1**a Collection of Links, 
   * **1**b Avoid getting upset by some Set Ups.
-* **2** indicates a page that is about a single topic as, e.g.
+* **2** and **4** indicates a page that is about a single topic as, e.g.
   * **2** Git,
   * **2** 10 Best AI Coding Assistant Tools in 2024.
+  * **4**2 C3 Minishell
