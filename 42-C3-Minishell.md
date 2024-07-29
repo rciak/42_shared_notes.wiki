@@ -24,7 +24,6 @@ ments, and redirections, from left to right, in the following order.
 2. words that are *not redirections* are **expanded**  
    (Note: The text does not say anything here if expansion take place or not when the word 
     after the redirection operator is a redirection;
-
     Actually it depends, e.g. if it is a heredoc redirection or not.)
 3. Redirections are performed as described above.
 4. The text after the ‘=’ in each variable assignment undergoes tilde expansion,
