@@ -13,9 +13,9 @@ Meld is useful for **local diffs** and in **combination with git**.
   * ***One Clic editing of differing text blocks*** for common actions like *replace text block* or *delete text block*.  
     ***Editing a file on the way*** is possible as well.
 * Meld can be **combined nicely with git**, enhancing viewing differences and potentially also merging: 
-  * ***show differences***, .e.g. those done *since the last commit*, or those
+  * ***Show differences***, .e.g. those done *since the last commit*, or those
     that happened to a file *between two specific commits*.
-  * Can be helpful in ***resolving merge conflicts***.
+  * Meld can be helpful in ***resolving merge conflicts***.
 
 
 # Setup
