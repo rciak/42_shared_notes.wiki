@@ -6,7 +6,7 @@
 
 # Features
 Meld is useful for **local diffs** and in **combination with git**.
-* Meld offers displaying and editing of **differences between folders and files**. For files this includes:
+* **Differences between folders and files** can be displayed and edited by meld. For files this includes:
   * ***Highlighting*** of not only *text blocks* that differ, but also of ***differences inside these blocks***.  
     (A big advantage in comparison to a usual `diff` command!)
   * ***Comparison of exactly chosen Text blocks*** can be achieved by *Synchronisation points*.
