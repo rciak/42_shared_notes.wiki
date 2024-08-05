@@ -1,14 +1,17 @@
 # In a nutshell ...
 
-* Meld is a quite good **optical diff-tool**, that can be used to *compare* files with *code* or other types of *text*, and even complete *folders*. 
+* Meld is a quite good free **optical diff-tool** with **editing** capabilities, that can be used to *compare* files containing *code* or other types of *text*, and even complete *folders*. 
 * It **combines nicely with git**, enhancing *merging / conflict resolution* as well as *viewing/editing differences*.
 
 
 # Features
-* Can be used for **local diffs**: 
-  * Meld shows ***differences between folders and files***, allowing to *copy* or *delete* them *with one click*.
-  * *Editing a file on the way* is possible as well.
-* Can be **combined nicely with git**, enhancing viewing differences and potentially also merging: 
+* Meld can be used for **local diffs**, i.e. for displaying and editing **differences between folders and files**. In case of files this includes:
+  * ***Highlighting*** of not only *text blocks* that differ, but also of ***differences inside these blocks***.  
+    (A big advantage in comparison to a usual `diff` command!)
+  * ***Comparison of exactly chosen Text blocks*** can be achieved by *Synchronisation points*.
+  * ***One Clic editing of differing text blocks*** for common actions like *replace text block* or *delete text block*.  
+    ***Editing a file on the way*** is possible as well.
+* Meld can be **combined nicely with git**, enhancing viewing differences and potentially also merging: 
   * ***show differences***, .e.g. those done *since the last commit*, or those
     that happened to a file *between two specific commits*.
   * Can be helpful in ***resolving merge conflicts***.
@@ -26,9 +29,9 @@ The provided arguments are *sample names* for files or folders. Please **addopt 
 * Start from console:  
   ` flatpak run --file-forwarding org.gnome.meld `
 * Show diffs between two files:  
-  `flatpak run --file-forwarding org.gnome.meld Makefile ../05_Push_swap/Makefile`
+  `flatpak run --file-forwarding org.gnome.meld` `Makefile` `../05_Push_swap/Makefile`
 * Show diffs between two folders:  
-  `flatpak run --file-forwarding org.gnome.meld 07_fractol tmp_for_diff_07_fractol`
+  `flatpak run --file-forwarding org.gnome.meld` `07_fractol` `tmp_for_diff_07_fractol`
 
 
 # Examples for use in connection with git
@@ -46,4 +49,4 @@ The provided arguments are *sample names* for files or folders. Please **addopt 
    `git difftool 1d86e2f 207a5ef`
 * Use meld as mergetool (when a conflict has occured) `git mergetool`
 
-¹ The configuration file provided in [installation guide][42_sn_install_meld] makes this currently (26.07.2024) the default (in contrast to the older version on Discord where the opposite had been set as default).
+¹ The configuration file provided in the [installation guide][42_sn_install_meld] makes this currently (26.07.2024) the default (in contrast to the older version on Discord where the opposite had been set as default).
