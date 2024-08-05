@@ -5,7 +5,7 @@
 
 
 # Features
-* Meld can be used for **local diffs**, i.e. for displaying and editing **differences between folders and files**. In case of files this includes:
+* Meld can be used for **local diffs**, i.e. for displaying and editing **differences between folders and files**. For files this includes:
   * ***Highlighting*** of not only *text blocks* that differ, but also of ***differences inside these blocks***.  
     (A big advantage in comparison to a usual `diff` command!)
   * ***Comparison of exactly chosen Text blocks*** can be achieved by *Synchronisation points*.
