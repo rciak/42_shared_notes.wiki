@@ -2,17 +2,21 @@
 
 This page gives some hints for installing the following tools:
 
-
-* [cflow and dot](#cflow_and_dot): Get overview over C-Code by caller diagrams 
+* [cflow and dot](#cflow_and_dot): Get overview over C-Code by caller diagrams.
+  * [pycflow2dot](#pyclow2dot): Good addition to [cflow and dot](#cflow_and_dot).
 * [Meld](#meld): A graphical difftool that combines nicely with git.
 
 # <a name="cflow_and_dot"></a> cflow and dot
-*Section updated on: 22.06.2024*
+*Section updated on: 08.08.2024*  
+If you like the following: Get the icing on the cake by installing pycflow2dot on top!
 
 ## Benefits:
 * Get visual overview of connection between function: Generate and see calling diagrams
 
 ## SETUP on 42 Vienna machines:
+
+### Installation steps
+
 1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
 
     ```
@@ -46,6 +50,32 @@ When compiling a C-Project with makefiles it is convenient to do also another st
       * **Modify** `--main=main` and `--depth=2` to your needs, cf. [Options for cflow][cflow_options].
 
 [cflow_options]: https://www.gnu.org/software/cflow/manual/html_node/Options.html#Options
+
+
+# <a name="pycflow2dot"></a> pycflow2dot
+*Section created on: 08.08.2024*
+
+## Benefits:
+
+* Adds nicely on top of [cflow and dot](#cflow_and_dot) for improved diagram generation:
+  * Better looking diagrams,
+  * Commands line interface seems to be quite convenient.
+
+## SETUP on 42 Vienna machines:
+
+### Preliminary remarks:
+* *Python* is currently installed as *Version 3.10.12*.
+* For more *details* and a *basic use example*
+  see [pycflow2dot](https://github.com/mlouielu/pycflow2dot).
+
+### Installation steps:
+
+1. Install first [cflow and dot](#cflow_and_dot)  
+2. Install **pycflow2dot** via pip
+
+   ```
+   pip install pycflow2dot
+   ```
 
 # <a name="meld"></a> Meld
 
