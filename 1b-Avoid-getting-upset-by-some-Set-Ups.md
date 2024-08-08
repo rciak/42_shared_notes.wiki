@@ -8,16 +8,19 @@ This page gives some hints for installing the following tools:
 
 # <a name="cflow_and_dot"></a> cflow and dot
 *Section updated on: 08.08.2024*  
-If you like the following: Get the icing on the cake by installing pycflow2dot on top!
 
-## Benefits:
+## Benefits
 * Get visual overview of connection between function: Generate and see calling diagrams
 
-## SETUP on 42 Vienna machines:
+## SETUP on 42 Vienna machines
+
+### Preliminary remark
+
+Consider additionally installing [pycflow2dot](#pycflow2dot), if you like cflow and dot and want to put the "icing on the cake".
 
 ### Installation steps
 
-1. Install **capt** package manager (somethinglike apt but only for installations of the current user)
+1. Install **capt** package manager (something like apt but only for installations of the current user)
 
     ```
     wget https://raw.githubusercontent.com/PanoramixDeDruide/Codam_apt/main/INSTALL.sh && chmod +x INSTALL.sh && ./INSTALL.sh
@@ -55,20 +58,20 @@ When compiling a C-Project with makefiles it is convenient to do also another st
 # <a name="pycflow2dot"></a> pycflow2dot
 *Section created on: 08.08.2024*
 
-## Benefits:
+## Benefits
 
 * Adds nicely on top of [cflow and dot](#cflow_and_dot) for improved diagram generation:
   * Better looking diagrams,
   * Commands line interface seems to be quite convenient.
 
-## SETUP on 42 Vienna machines:
+## SETUP on 42 Vienna machines
 
-### Preliminary remarks:
+### Preliminary remarks
 * *Python* is currently installed as *Version 3.10.12*.
 * For more *details* and a *basic use example*
   see [pycflow2dot](https://github.com/mlouielu/pycflow2dot).
 
-### Installation steps:
+### Installation steps
 
 1. Install first [cflow and dot](#cflow_and_dot)  
 2. Install **pycflow2dot** via pip
@@ -79,7 +82,7 @@ When compiling a C-Project with makefiles it is convenient to do also another st
 
 # <a name="meld"></a> Meld
 
-## Benefits:
+## Benefits
 * Shows differences between folders and files
 * Can be used as plugin for git:  
   `git difftool` and `git mergetool` are more easy to use:  
@@ -87,7 +90,7 @@ When compiling a C-Project with makefiles it is convenient to do also another st
   * showing differences since the last commit,
   * resolving merge conflicts.
 
-## SETUP on 42 Vienna machines:
+## SETUP on 42 Vienna machines
 
 1. Install meld:
   * Go with the mouse to the right bottom corner and click on the *Icon with 9 dots*
