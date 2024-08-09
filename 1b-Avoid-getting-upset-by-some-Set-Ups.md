@@ -69,10 +69,10 @@ When compiling a C-Project with makefiles it is convenient to do also another st
 ### Preliminary remarks
 * *Python* is currently installed as *Version 3.10.12*.
 * For more *details* and a *use example*
-  see the fork [pycflow2dot][most_recent_pycflow2dot].  
-  (Note that the [original repository][ori_pycflow2dot] has been set as archieved by its owner valbendan
-  in on Mar 18, 2020, making it read only. Also note that the fork of Ioannis Filippidis ("johnyf")
-  seems to be no longer be publicly available, while the last commit of many other [forks][forks_pycflow2_dot] look often similar or identical...)
+  see the David Zabalas ("davidzr") [fork of pycflow2dot][most_recent_pycflow2dot].  
+  (Note that the [original repository][ori_pycflow2dot] by "valbendan" has been set as archieved
+  in on Mar 18, 2020, making it read only. Also note that the fork of the later maintainer Ioannis Filippidis ("johnyf")
+  seems to be no longer be publicly available, while he still showed some activity in some of the other [forks][forks_pycflow2_dot].)
 
 [most_recent_pycflow2dot]: https://github.com/davidzr/pycflow2dot
 [ori_pycflow2dot]: https://github.com/valbendan/pycflow2dotis
