@@ -72,7 +72,7 @@ When compiling a C-Project with makefiles it is convenient to do also another st
   see the David Zabalas ("davidzr") [fork of pycflow2dot][most_recent_pycflow2dot].  
   (Note that the [original repository][ori_pycflow2dot] by "valbendan" has been set as archieved
   in on Mar 18, 2020, making it read only. Also note that the fork of the later maintainer Ioannis Filippidis ("johnyf")
-  seems to be no longer be publicly available, while he still showed some activity in some of the other [forks][forks_pycflow2_dot].)
+  seems no longer to be publicly available, while he still showed some activity in some of the other [forks][forks_pycflow2_dot].)
 
 [most_recent_pycflow2dot]: https://github.com/davidzr/pycflow2dot
 [ori_pycflow2dot]: https://github.com/valbendan/pycflow2dotis
