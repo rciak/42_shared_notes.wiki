@@ -3,7 +3,7 @@
 This archived Wiki is just kept available for former users convenience.
 Consider visiting its [successor].  
 
-[succesor]: https://github.com/rciak/42-notes-public/wiki
+[successor]: https://github.com/rciak/42-notes-public/wiki
 
 
 **🖖 Welcome to the 42_shared_notes wiki !**
