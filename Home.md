@@ -1,7 +1,7 @@
 ** Important note **
 
 This archived Wiki is just kept available for former users convenience.
-Consider visiting its [succesor].  
+Consider visiting its [successor].  
 
 [succesor]: https://github.com/rciak/42-notes-public/wiki
 
