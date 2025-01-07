@@ -1,4 +1,4 @@
-** Important note **
+**Important note**
 
 This archived Wiki is just kept available for former users convenience.
 Consider visiting its [successor].  
